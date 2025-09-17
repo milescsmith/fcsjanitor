@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "fcsjanitor"
-version = "0.9.0"
+version = "0.9.1"
 description = "Clean up CyTOF FCS files as per the Standard Biotools recommendations"
 authors = [
     {name = "Miles Smith", email = "miles-smith@omrf.org"},

@@ -140,3 +140,4 @@ cython_debug/
 **/*.ipynb
 **/*.fcs
 README_files/*
+.ruff_cache

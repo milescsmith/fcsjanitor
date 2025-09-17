@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.1 - 2025-09-17
+
+### Change:
+- Update dependencies
+- Clean up unused files from repo (i.e. `poetry.lock`)
+
 ## 0.9.0 - 2025-07-16
 
 ### Change:
